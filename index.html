@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#170b2b">
+<title>Happy New Year 2027 ❤️ Molu Moly</title>
+
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,serif}
+body{
+ color:white;
+ background:radial-gradient(ellipse at 50% 20%,#51205e,#211037 45%,#090817);
+ overflow-x:hidden
+}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:25px 15px}
+.card{
+ width:min(720px,100%);text-align:center;padding:35px 22px;
+ border:1px solid #ffffff40;border-radius:28px;
+ background:#160d28dd;box-shadow:0 20px 90px #0008
+}
+.eyebrow{letter-spacing:4px;color:#ffd5a1;font-size:12px}
+h1{font-size:clamp(35px,8vw,68px);color:#ffe4ae;text-shadow:0 0 22px #ff9d6b}
+.year{font-size:clamp(55px,12vw,94px);font-weight:bold;color:white;text-shadow:0 0 25px #ff5caa}
+.heart{font-size:35px;animation:pulse 1.2s infinite}
+.message{font-size:19px;line-height:1.9;margin:24px auto;max-width:570px;color:#fff2f7}
+.highlight{color:#ffd7a0;font-weight:bold}
+.signature{font-size:23px;color:#ffc5dc}
+button{
+ margin-top:25px;border:0;border-radius:999px;padding:14px 25px;
+ background:linear-gradient(100deg,#ff78aa,#ffc36d);
+ color:#32102d;font-weight:bold;font-size:16px;cursor:pointer
+}
+.hint{font-size:12px;color:#ffffffa8;margin-top:15px}
+.float{position:fixed;z-index:2;bottom:-40px;font-size:24px;animation:rise linear forwards;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.22)}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+
+/* Full screen flower surprise */
+#loveSurprise{
+ display:none;position:fixed;inset:0;z-index:100;
+ background:radial-gradient(circle at center,#79265f,#220d35 65%,#090817);
+ align-items:center;justify-content:center;
+ flex-direction:column;text-align:center;
+ padding:25px;overflow:hidden
+}
+#loveSurprise.show{display:flex;animation:appear 1s ease}
+@keyframes appear{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+
+.love-title{
+ font-size:clamp(30px,7vw,55px);
+ color:#ffd5e8;text-shadow:0 0 25px #ff69b4;
+ animation:pulse 1.5s infinite
+}
+.love-message{
+ font-size:clamp(16px,3vw,21px);
+ line-height:1.8;max-width:620px;color:white
+}
+.flower{
+ position:fixed;top:-60px;z-index:110;
+ font-size:30px;pointer-events:none;
+ animation:flowerFall linear forwards
+}
+@keyframes flowerFall{
+ to{transform:translateY(110vh) rotate(720deg);opacity:0}
+}
+.bloom{font-size:clamp(45px,10vw,75px);animation:bloom 2s infinite alternate}
+@keyframes bloom{to{transform:scale(1.15) rotate(8deg)}}
+.close-btn{z-index:120}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<main class="wrap">
+<section class="card">
+
+<div class="eyebrow">A little wish, from my heart ❤️</div>
+<h1>Happy New Year</h1>
+<div class="year">2027</div>
+<div class="heart">❤️</div>
+
+<p class="message">
+मेरी प्यारी <span class="highlight">Molu Moly</span>,<br><br>
+
+नया साल शुरू हो गया है, लेकिन मेरे दिल में तुम्हारे लिए जो जगह है,
+वह कभी नहीं बदलेगी। तुम्हारी मुस्कान मेरे हर दिन को खास बना देती है।
+
+<br><br>
+
+वक्त बदलेगा, साल बदलेंगे, लेकिन एक बात हमेशा याद रखना—
+
+<span class="highlight">
+तुम मेरे लिए आज भी खास हो, कल भी खास रहोगी
+और जिंदगी के हर आने वाले साल में हमेशा खास रहोगी।
+</span>
+
+<br><br>
+
+मेरी दुआ है कि तुम्हारी जिंदगी खुशियों, प्यार और मुस्कान से भरी रहे।
+तुम्हारा हर सपना पूरा हो।
+</p>
+
+<div class="signature">I Love You, Molu Moly ❤️</div>
+
+<button id="surprise">Open Your Special Surprise 💝</button>
+<div class="hint">A special surprise is waiting for you 🌹</div>
+
+</section>
+</main>
+
+<!-- Romantic Surprise -->
+<div id="loveSurprise">
+
+<div class="bloom">💐🌹💖🌹💐</div>
+
+<h1 class="love-title">For My Molu Moly ❤️</h1>
+
+<p class="love-message">
+
+मेरी प्यारी Molu Moly ❤️
+
+<br><br>
+
+तुम मेरी जिंदगी का सबसे खूबसूरत एहसास हो।
+
+तुम्हारी मुस्कान मेरे लिए दुनिया की सबसे प्यारी चीज है।
+
+<br><br>
+
+🌹 तुम्हारे लिए ये फूल और मेरा सारा प्यार 🌹
+
+<br><br>
+
+साल बदलेंगे, मौसम बदलेंगे,
+लेकिन तुम्हारे लिए मेरा प्यार कभी नहीं बदलेगा।
+
+<br><br>
+
+<span class="highlight">
+तुम हमेशा मेरे लिए Special थी,
+Special हो और हमेशा Special रहोगी।
+</span>
+
+<br><br>
+
+I LOVE YOU FOREVER! 😘❤️
+
+</p>
+
+<div class="bloom">🌷💖🌸💖🌷</div>
+
+<button class="close-btn" onclick="closeLoveSurprise()">
+Close With Love ❤️
+</button>
+
+</div>
+
+<script>
+const canvas=document.getElementById('fireworks');
+const ctx=canvas.getContext('2d');
+
+let w,h,particles=[];
+
+function resize(){
+ canvas.width=innerWidth*devicePixelRatio;
+ canvas.height=innerHeight*devicePixelRatio;
+ ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+ w=innerWidth;h=innerHeight;
+}
+addEventListener('resize',resize);
+resize();
+
+function burst(x=Math.random()*w,y=Math.random()*h*.55){
+ const hue=Math.random()*360;
+ for(let i=0;i<85;i++){
+  let a=Math.PI*2*i/85,s=1+Math.random()*5;
+  particles.push({
+   x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,
+   life:65+Math.random()*25,hue,size:1+Math.random()*2
+  });
+ }
+}
+
+function animate(){
+ ctx.clearRect(0,0,w,h);
+ particles=particles.filter(p=>p.life>0);
+ for(const p of particles){
+  p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.99;p.life--;
+  ctx.globalAlpha=Math.max(0,p.life/90);
+  ctx.fillStyle=`hsl(${p.hue},100%,70%)`;
+  ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fill();
+ }
+ ctx.globalAlpha=1;
+ requestAnimationFrame(animate);
+}
+animate();
+setInterval(()=>burst(),950);
+
+function heart(){
+ const el=document.createElement('div');
+ el.className='float';
+ el.textContent=['💖','💕','❤️','✨','🌹'][Math.floor(Math.random()*5)];
+ el.style.left=Math.random()*100+'vw';
+ el.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),10500);
+}
+setInterval(heart,650);
+
+/* Flower shower */
+let flowerTimer=null;
+
+function flowerShower(){
+ const flower=document.createElement('div');
+ flower.className='flower';
+ flower.textContent=['🌹','🌸','🌺','🌷','💮','💖'][Math.floor(Math.random()*6)];
+ flower.style.left=Math.random()*100+'vw';
+ flower.style.animationDuration=(3+Math.random()*4)+'s';
+ document.body.appendChild(flower);
+ setTimeout(()=>flower.remove(),7500);
+}
+
+document.getElementById('surprise').addEventListener('click',()=>{
+ document.getElementById('loveSurprise').classList.add('show');
+
+ if(flowerTimer) clearInterval(flowerTimer);
+
+ for(let i=0;i<12;i++){
+  setTimeout(()=>burst(Math.random()*w,Math.random()*h*.6),i*180);
+ }
+
+ for(let i=0;i<50;i++){
+  setTimeout(flowerShower,i*80);
+ }
+
+ flowerTimer=setInterval(flowerShower,180);
+});
+
+function closeLoveSurprise(){
+ document.getElementById('loveSurprise').classList.remove('show');
+ if(flowerTimer){
+  clearInterval(flowerTimer);
+  flowerTimer=null;
+ }
+}
+</script>
+
+</body>
+</html>
